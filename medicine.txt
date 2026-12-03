@@ -1,2 +1,2 @@
 Name                |   Bought Price|     Stock|     Sell Price|      Sold| Remaining|    Earned|      cost|    Profit|       Tax
-malon               |            200|        20|            300|        10|        10|      3000|      2000|      1000|    150.00
+Chester              |            200|        20|            300|        10|        10|      3000|      2000|      1000|    150.00
